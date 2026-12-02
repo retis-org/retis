@@ -96,9 +96,9 @@ end
 Vagrant.configure("2") do |config|
   config.vm.box_check_update = false
 
-  config.vm.define "x86_64-f44" do |fedora|
-    fedora.vm.box = "fedora-44-cloud"
-    fedora.vm.box_url = get_box("https://download.fedoraproject.org/pub/fedora/linux/releases/44/Cloud/x86_64/images/", /.*vagrant\.libvirt\.box$/)
+  config.vm.define "x86_64-f45" do |fedora|
+    fedora.vm.box = "fedora-45-cloud"
+    fedora.vm.box_url = get_box("https://download.fedoraproject.org/pub/fedora/linux/releases/45/Cloud/x86_64/images/", /.*vagrant\.libvirt\.box$/)
 
     grow_vm_disk(fedora)
 
